@@ -16,6 +16,14 @@ class ServiciosController
         $this->servicios = new Servicios($db);
     }
 
+    // MOSTRAR VISTA WEB
+    public function vista(): void
+    {
+    $servicios = $this->servicios->obtenerTodos();
+
+    require_once __DIR__ . '/../Views/servicios/index.php';
+    }
+
     // LISTAR TODOS
     public function index(): void
     {

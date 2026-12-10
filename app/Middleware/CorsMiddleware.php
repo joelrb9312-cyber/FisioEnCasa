@@ -19,11 +19,6 @@ class CorsMiddleware
             'Access-Control-Allow-Headers: Content-Type, Authorization'
         );
 
-        // Tipo de contenido
-        header(
-            'Content-Type: application/json; charset=UTF-8'
-        );
-
         // Responder a las solicitudes preflight
         if ($_SERVER['REQUEST_METHOD'] === 'OPTIONS') {
 
